@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プロフィール</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="card">
+
+    <!-- ▼ 写真を載せるところ -->
+    <!-- あとで images フォルダに写真を入れて、下の src を書き換えてください -->
+    <!-- 例: src="images/profile.jpg" -->
+    <div class="photo">
+      <img id="profile-photo" src="images/profile.jpg" alt="プロフィール写真">
+    </div>
+
+    <!-- ▼ 名前 -->
+    <h1 class="name">ここに名前</h1>
+
+    <!-- ▼ 大学・学部学科・学年 -->
+    <ul class="info">
+      <li><span class="label">大学</span><span class="value">ここに大学名</span></li>
+      <li><span class="label">学部・学科</span><span class="value">ここに学部学科名</span></li>
+      <li><span class="label">学年</span><span class="value">ここに学年</span></li>
+    </ul>
+
+    <!-- ▼ 趣味 -->
+    <section class="hobbies">
+      <h2 class="hobbies-title">趣味</h2>
+      <ul class="hobbies-list">
+        <li>ここに趣味1</li>
+        <li>ここに趣味2</li>
+        <li>ここに趣味3</li>
+      </ul>
+    </section>
+
+    <!-- ▼ 表示切り替えボタン（ライト／ダーク） -->
+    <button id="theme-toggle" class="theme-toggle" type="button">表示を切り替える</button>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
