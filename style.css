@@ -1,0 +1,155 @@
+/* ===== 全体の設定 ===== */
+:root {
+  --bg: #f4f6f9;
+  --card-bg: #ffffff;
+  --text: #1f2933;
+  --sub-text: #52606d;
+  --accent: #3b7dd8;
+  --border: #e4e7eb;
+  --shadow: rgba(0, 0, 0, 0.08);
+}
+
+/* ダークモード用の色（JavaScript で body に dark クラスを付けると切り替わる） */
+body.dark {
+  --bg: #1a1d23;
+  --card-bg: #242933;
+  --text: #f0f2f5;
+  --sub-text: #a9b2bd;
+  --accent: #6aa3f0;
+  --border: #3a414d;
+  --shadow: rgba(0, 0, 0, 0.4);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 24px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* ===== カード本体 ===== */
+.card {
+  background: var(--card-bg);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px var(--shadow);
+  padding: 40px 32px;
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  transition: background 0.3s ease;
+}
+
+/* ===== 写真 ===== */
+.photo {
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid var(--accent);
+  background: var(--border);
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* 写真がまだ無いときに表示されるプレースホルダー */
+.photo.placeholder {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--sub-text);
+  font-size: 13px;
+}
+
+.photo.placeholder img {
+  display: none;
+}
+
+.photo.placeholder::after {
+  content: "写真を入れてください";
+}
+
+/* ===== 名前 ===== */
+.name {
+  font-size: 26px;
+  margin-bottom: 24px;
+}
+
+/* ===== 基本情報 ===== */
+.info {
+  list-style: none;
+  text-align: left;
+  margin-bottom: 28px;
+}
+
+.info li {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 4px;
+  border-bottom: 1px solid var(--border);
+}
+
+.info .label {
+  color: var(--sub-text);
+  font-size: 14px;
+}
+
+.info .value {
+  font-weight: 600;
+}
+
+/* ===== 趣味 ===== */
+.hobbies {
+  text-align: left;
+  margin-bottom: 28px;
+}
+
+.hobbies-title {
+  font-size: 16px;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+.hobbies-list {
+  list-style: none;
+}
+
+.hobbies-list li {
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  background: var(--bg);
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+/* ===== 切り替えボタン ===== */
+.theme-toggle {
+  background: var(--accent);
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 24px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.theme-toggle:hover {
+  opacity: 0.85;
+}
